@@ -1,6 +1,6 @@
 ---
 title: "Mobile 100, Desktop 87: The CLS Bug I Almost Missed on UtilzyHub"
-date: 2026-12-13 04:40:00 +0530
+date: 2026-12-13 04:30:00 +0530
 categories: [Web Development, SEO]
 tags: [Core Web Vitals, CLS, PageSpeed, Web Performance, CSS, UtilzyHub]
 description: "UtilzyHub scored 100 on Mobile PageSpeed but only 87 on Desktop. The culprit was a 0.245 CLS from font swapping — here is the short version and what fixed it."
