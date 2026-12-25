@@ -1,10 +1,11 @@
 ---
 layout: post
 
-title: "Kimi K3 GGUF - How to Run the World's Largest Open-Weight AI Model Locally"
-description: "Learn how to run Moonshot AI's Kimi K3 GGUF locally with Unsloth. Explore GGUF quantizations, hardware requirements, llama.cpp setup, benchmarks, and performance of the 2.8T open-weight AI model."
+title: "Kimi K3 GGUF: Run the 2.8T Model Locally (RAM + Setup Guide)"
+description: "Run Kimi K3 GGUF locally with llama.cpp and Unsloth: which quant to pick, how much RAM/VRAM you need, exact setup commands and real performance numbers."
 
 date: 2026-07-29 23:55:00 +0530
+last_modified_at: 2026-12-26 03:50:00 +0530
 author: Asad Faizee
 
 categories:

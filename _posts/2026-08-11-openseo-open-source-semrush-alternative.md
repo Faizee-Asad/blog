@@ -1,10 +1,11 @@
 ---
 layout: post
 
-title: "OpenSEO: The Open-Source Semrush Alternative Starting at $10/Month"
-description: "Discover OpenSEO, an open-source Semrush and Ahrefs alternative for keyword research, rank tracking, backlinks, site audits, competitor analysis, and AI SEO workflows. Learn how to self-host it with Docker and connect SEO data to AI agents through MCP."
+title: "OpenSEO Pricing + Review: Open-Source Semrush Alternative ($10/mo)"
+description: "OpenSEO pricing, features and self-hosting guide: the open-source Semrush and Ahrefs alternative for keyword research, rank tracking, backlinks and site audits."
 
 date: 2026-08-10 03:10:00 +0530
+last_modified_at: 2026-12-26 03:50:00 +0530
 author: Asad Faizee
 
 categories:

@@ -1,10 +1,11 @@
 ---
 layout: post
 
-title: "OpenMythos Explained: Reconstructing Claude Mythos Architecture in PyTorch"
-description: "Discover OpenMythos, an open-source theoretical reconstruction of Claude Mythos. Explore recurrent-depth transformers, latent reasoning, Mixture of Experts, installation, and its limitations."
+title: "What Is OpenMythos? Claude Mythos Architecture, Explained Simply"
+description: "OpenMythos explained: the open-source reconstruction of Claude Mythos — recurrent-depth transformers, latent reasoning, MoE, how to install it, and its limits."
 
 date: 2026-11-09 17:48:00 +0530
+last_modified_at: 2026-12-26 03:50:00 +0530
 author: Asad Faizee
 
 categories:

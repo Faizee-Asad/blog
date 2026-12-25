@@ -1,10 +1,11 @@
 ---
 layout: post
 
-title: "ChatGPT Image Generation: 10 Visual Styles for Learning (With Exact Prompts)"
-description: "Discover 10 powerful ChatGPT image generation styles for learning, including whiteboards, mind maps, cheat sheets, flowcharts, blueprints, and classroom notes. Includes exact prompts for GPT-4o educational images."
+title: "10 ChatGPT Image Styles (Copy-Paste Prompts for Each) — 2026"
+description: "10 ChatGPT image styles with exact copy-paste prompts: whiteboard, mind map, cheat sheet, flowchart, blueprint and more. Works with ChatGPT image generation."
 
 date: 2026-08-01 15:50:00 +0530
+last_modified_at: 2026-12-26 03:50:00 +0530
 author: Asad Faizee
 
 categories:
@@ -352,6 +353,9 @@ Match the visual structure to the conceptual structure. That's when these images
 '''
 
 ## Keep reading
+
+- [ChatGPT Study Notes Prompts](/posts/chatgpt-study-notes-prompts/)
+- [OpenSEO Pricing + Review: Open-Source Semrush Alternative ($10/mo)](/posts/openseo-open-source-semrush-alternative/)
 
 - [Oil-Motion: AI-Powered Scroll and Mouse Animations for Websites](/posts/oil-motion-ai-web-animations/)
 - [God's Eye View: track live flights, ships and satellites on an open-source 3D globe (2026 guide)](/posts/gods-eye-view-live-tracking-guide/)
